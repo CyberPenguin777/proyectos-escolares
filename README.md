@@ -1,18 +1,8 @@
 # Proyectos escolares
 
-16 prácticas de Ingeniería en Sistemas Computacionales. Cada proyecto se ejecuta de forma independiente.
+12 prácticas de Ingeniería en Sistemas Computacionales. Cada proyecto se ejecuta de forma independiente.
 
-| Circuito de la pantalla LCD | Topología de la red inalámbrica |
-| :---: | :---: |
-| [![Circuito de la pantalla LCD](lcd-con-arduino/assets/circuito.png)](lcd-con-arduino/) | [![Topología de la red inalámbrica](configuracion-wlan/images/ImagenRouter.png)](configuracion-wlan/) |
-
-## Aplicaciones y sistemas
-
-| Proyecto | Tecnologías | Descripción |
-| :--- | :--- | :--- |
-| [Bot universitario](bot-universitario/) | Python, MySQL, Telegram Bot | Consulta de requisitos y seguimiento de trámites en Telegram. |
-| [Gestión clínica en PHP](gestion-clinica-php/) | PHP, MySQL | Gestión de pacientes y especialistas desde el navegador. |
-| [Gestión clínica en Java](gestion-clinica-java/) | Java, MySQL | Acceso por consola a la misma base de datos que utiliza la aplicación web. |
+[![Circuito de la pantalla LCD](lcd-con-arduino/assets/circuito.png)](lcd-con-arduino/)
 
 ## Simulación y métodos numéricos
 
@@ -32,7 +22,7 @@
 | [Optimización de código](optimizacion-de-codigo/) | Python | Medición del tiempo de ejecución de algoritmos equivalentes. |
 | [Excepciones en operaciones bancarias](excepciones-bancarias-java/) | Java | Recuperación ante errores de entrada en una aplicación bancaria. |
 
-## Arquitectura de computadoras y redes
+## Arquitectura de computadoras
 
 | Proyecto | Tecnologías | Descripción |
 | :--- | :--- | :--- |
@@ -40,7 +30,13 @@
 | [Ahorro para el retiro en ensamblador](ahorro-para-el-retiro/) | Ensamblador x86 | Proyección del ahorro a partir de las aportaciones y la tasa de interés. |
 | [Máximo y mínimo de un arreglo](extremos-en-arreglos/) | HTML, MASM x64 | Búsqueda de extremos en memoria mediante comparaciones y saltos. |
 | [Pantalla LCD con Arduino](lcd-con-arduino/) | C++ | Control del texto y del intervalo entre mensajes en una pantalla LCD. |
-| [Configuración de redes WLAN](configuracion-wlan/) | JavaScript | Configuración de redes inalámbricas domésticas y de campus. |
+
+## Proyectos independientes
+
+- [Gestión clínica en PHP](https://github.com/CyberPenguin777/gestion-clinica-php)
+- [Gestión clínica en Java](https://github.com/CyberPenguin777/gestion-clinica-java)
+- [Bot universitario](https://github.com/CyberPenguin777/bot-universitario)
+- [Configuración de redes WLAN](https://github.com/CyberPenguin777/configuracion-wlan)
 
 ## Preparación del entorno
 
@@ -51,7 +47,7 @@ git clone https://github.com/CyberPenguin777/proyectos-escolares.git
 cd proyectos-escolares
 ```
 
-Ejecuta los comandos de cada práctica desde su carpeta. Para las aplicaciones clínicas usa una base de datos local con registros ficticios.
+Ejecuta los comandos de cada práctica desde su carpeta.
 
 ### Entorno virtual de Python
 
