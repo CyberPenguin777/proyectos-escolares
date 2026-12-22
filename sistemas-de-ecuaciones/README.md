@@ -2,6 +2,8 @@
 
 Para resolver un sistema lineal, Gauss-Jordan transforma la matriz mediante operaciones por filas. Los métodos iterativos parten de una aproximación y la corrigen en cada ronda. Jacobi toma los valores de la ronda anterior, mientras que Gauss-Seidel aprovecha cada valor en cuanto lo calcula.
 
+
+![Resolución de un sistema lineal mediante Gauss-Jordan en consola](capturas/vista.png)
 ## Cómo reproducir la práctica
 
 1. Instala un JDK 17 y compila con `javac -encoding UTF-8 *.java`.

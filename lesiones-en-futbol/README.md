@@ -2,6 +2,8 @@
 
 Dos futbolistas con distinta carga de entrenamiento pueden pasar un número diferente de días de baja. El simulador estima la probabilidad semanal de lesión a partir de los datos de cada jugador y genera un historial por temporada. Los resultados sirven para estudiar el modelo, sin valor diagnóstico.
 
+
+![Interfaz del simulador de lesiones en el fútbol con resultados y gráficas](capturas/vista.png)
 ## Cómo reproducir la práctica
 
 1. Usa Python con Tkinter. Ejecuta `python3 -m pip install pandas matplotlib openpyxl`.

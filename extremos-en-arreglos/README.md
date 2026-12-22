@@ -2,6 +2,8 @@
 
 Para encontrar los extremos de un arreglo basta recorrerlo una vez. El programa toma el primer elemento como mínimo y máximo provisional. Cada vez que lee un valor fuera de ese intervalo, actualiza el registro correspondiente.
 
+
+![Portada de la presentación interactiva de máximo y mínimo en un arreglo](capturas/vista.png)
 ## Cómo abrir la presentación
 
 1. Abre [index.html](index.html) con las imágenes en la misma carpeta.

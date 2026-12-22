@@ -2,6 +2,8 @@
 
 ¿Cómo cambia una muestra cuando aumenta la probabilidad de éxito? La aplicación dibuja la distribución de los valores generados y permite variar sus parámetros. Por ejemplo, Bernoulli modela un resultado binario y la distribución exponencial describe tiempos de espera.
 
+
+![Ventana principal del generador de variables aleatorias](capturas/vista.png)
 ## Cómo reproducir la práctica
 
 1. Comprueba que `python3 -m tkinter` abre una ventana. Instala las bibliotecas con `python3 -m pip install numpy matplotlib scipy pillow`.

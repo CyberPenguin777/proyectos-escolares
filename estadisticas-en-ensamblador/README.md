@@ -2,6 +2,8 @@
 
 El programa calcula el promedio de cuatro enteros y muestra el intervalo que abarcan. Para ello acumula la suma y compara los valores con los extremos encontrados hasta ese momento.
 
+
+![Cálculo de suma, promedio, mayor y menor en consola](capturas/vista.png)
 ## Cómo reproducir la práctica
 
 1. Crea un proyecto de consola x86 con MASM en Visual Studio para Windows. Configura las rutas de inclusión y enlace de Irvine32.

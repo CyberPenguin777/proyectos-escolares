@@ -2,6 +2,8 @@
 
 Al escribir una letra en un menú que espera un número, el usuario puede corregir la entrada sin reiniciar el programa. La aplicación reproduce ese caso durante una operación bancaria y muestra cómo Java recupera el control después de una excepción.
 
+
+![Manejo de excepciones y recuperación del menú bancario en Java](capturas/vista.png)
 ## Cómo reproducir la práctica
 
 1. Instala un JDK 17. Desde esta carpeta ejecuta `javac -encoding UTF-8 -d out Bitacora/src/*.java`.

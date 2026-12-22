@@ -2,6 +2,8 @@
 
 Una secuencia puede repartir sus valores de manera uniforme y aun así presentar patrones. El programa compara dos generadores, el de congruencia lineal y el de cuadrado medio. Cada vez que la secuencia cruza la media comienza una nueva racha, también llamada corrida. Una simulación de Monte Carlo ilustra cómo usar números aleatorios para situar enemigos en un escenario.
 
+
+![Gráficas de dispersión y simulación de Monte Carlo de enemigos](capturas/vista.png)
 ## Cómo reproducir la práctica
 
 1. Ejecuta `python3 -m pip install numpy matplotlib scipy`.
