@@ -20,3 +20,6 @@ env/
 dist/
 build/
 *.log
+
+# Archivos compilados de Java
+*.class
