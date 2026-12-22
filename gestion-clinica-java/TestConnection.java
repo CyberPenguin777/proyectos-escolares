@@ -1,46 +1,16 @@
 import java.sql.Connection;
-import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class TestConnection {
     public static void main(String[] args) {
-        // Puede cambiar el puerto
-        String url = "jdbc:mysql://localhost:3306/dbtest?useSSL=false&serverTimezone=UTC";
-        String usuario = "REDACTED";
-
-        String password = "";
-
-        System.out.println("Intentando conectar a: " + url);
-        System.out.println("Usuario: " + usuario);
-
-        try {
-            Class.forName("com.mysql.cj.jdbc.Driver");
-
-            Connection conexion = DriverManager.getConnection(url, usuario, password);
-
-            if (conexion != null) {
-                System.out.println("-------------------------------------------------");
-                System.out.println("¡CONEXIÓN EXITOSA!");
-                System.out.println("Se ha conectado correctamente a la base de datos 'dbtest'.");
-                System.out.println("-------------------------------------------------");
-                conexion.close();
-            }
-        } catch (ClassNotFoundException e) {
-            System.err.println("ERROR: No se encontró el Driver JDBC.");
-            System.err.println(
-                    "Asegúrate de tener el archivo 'mysql-connector-j-X.X.X.jar' en la misma carpeta o en el ClassPath.");
-            e.printStackTrace();
+        try (Connection db = ClinicaDb.connect()) {
+            System.out.println("Conexión a MySQL establecida.");
+        } catch (IllegalStateException e) {
+            System.err.println(e.getMessage());
+            System.exit(1);
         } catch (SQLException e) {
-            System.err.println("ERROR DE CONEXIÓN SQL:");
-            System.err.println("Mensaje: " + e.getMessage());
-            System.err.println("Estado SQL: " + e.getSQLState());
-            System.err.println("Código de error: " + e.getErrorCode());
-
-            if (e.getErrorCode() == 1045) {
-                System.out.println("\nPISTA: Error de acceso. Verifica tu usuario y contraseña.");
-                System.out.println("Si usas WampServer por defecto, prueba poniendo la password vacía en el código.");
-            }
+            System.err.println("Revisa MySQL, el controlador y las variables de conexión.");
+            System.exit(1);
         }
     }
 }
-

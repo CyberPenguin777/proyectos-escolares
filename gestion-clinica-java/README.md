@@ -10,9 +10,28 @@ El menú dirige cada operación a la clase de pacientes o de especialistas. JDBC
 
 ## Cómo replicarlo
 
-1. Instala un JDK 17 y MySQL. Prepara las tablas de `dbtest` con el [instalador de la práctica en PHP](../gestion-clinica-php/README.md). También puedes copiar las sentencias de creación de pacientes y especialistas de `setup_center_db.php` a MySQL.
-2. Ajusta los datos locales de conexión en `CrudPacientes.java`, `CrudEspecialistas.java` y `TestConnection.java`. Compila con `javac -encoding UTF-8 -cp "*" *.java`.
-3. Ejecuta `java -cp ".:*" TestConnection` y luego `java -cp ".:*" MenuPrincipal`. En Windows cambia `.:*` por `.;*`.
+Usa MySQL en el puerto 3306 y una cuenta local de pruebas con permisos para la base `dbtest`. Si la clave anterior se publicó en GitHub, cámbiala primero en MySQL. El programa lee las variables del proceso. Los valores de `.env.example` son una referencia y no se cargan automáticamente.
+
+En macOS o Linux abre Bash en esta carpeta. Define las variables en la misma terminal donde iniciarás la aplicación. Las dos últimas son opcionales.
+
+```bash
+read -r -p "Usuario MySQL: " CLINICA_DB_USER
+read -rs -p "Contraseña MySQL: " CLINICA_DB_PASSWORD
+echo
+export CLINICA_DB_USER CLINICA_DB_PASSWORD
+export CLINICA_DB_HOST=localhost
+export CLINICA_DB_NAME=dbtest
+```
+
+Instala un JDK 17 y prepara las tablas de pacientes y especialistas con el [instalador de PHP](../gestion-clinica-php/README.md). La versión Java utiliza solo las variables de MySQL.
+
+```bash
+javac -encoding UTF-8 -cp "*" *.java
+java -cp ".:*" TestConnection
+java -cp ".:*" MenuPrincipal
+```
+
+Inicia el menú cuando la prueba confirme la conexión. En Windows usa `.;*` en lugar de `.:*` para incluir el controlador JDBC. Cierra la terminal al terminar.
 
 ## Prueba de ejemplo
 

@@ -1,16 +1,22 @@
 <?php
-     define('_HOST_NAME','localhost');
-     define('_DATABASE_USER_NAME','REDACTED');
-     define('_DATABASE_PASSWORD','REDACTED');
-     define('_DATABASE_NAME','dbtest');
-      
-     $MySQLiconn = new MySQLi(_HOST_NAME,
-                              _DATABASE_USER_NAME,
-                              _DATABASE_PASSWORD,
-                              _DATABASE_NAME);
-  
-     if($MySQLiconn->connect_errno)
-     {
-       die("ERROR := ".$MySQLiconn->connect_error);
-     }
-?>
+function requiredEnv(string $key): string {
+    $value = getenv($key);
+    if ($value === false || trim($value) === '') {
+        http_response_code(500);
+        exit("Falta configurar $key.\n");
+    }
+    return $value;
+}
+
+$user = requiredEnv('CLINICA_DB_USER');
+$password = requiredEnv('CLINICA_DB_PASSWORD');
+mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
+try {
+    $MySQLiconn = new mysqli(getenv('CLINICA_DB_HOST') ?: 'localhost',
+        $user, $password, getenv('CLINICA_DB_NAME') ?: 'dbtest', 3306);
+    $MySQLiconn->set_charset('utf8mb4');
+} catch (mysqli_sql_exception $e) {
+    http_response_code(500);
+    exit("No se pudo conectar a MySQL. Revisa la configuración local.\n");
+}
+unset($user, $password);

@@ -4,12 +4,9 @@ import java.util.Scanner;
 public class CrudEspecialistas {
 
     // Configuración de la conexión
-    static final String URL = "jdbc:mysql://localhost:3306/dbtest?useSSL=false&serverTimezone=UTC";
-    static final String USER = "REDACTED";
-    static final String PASS = ""; // Cambiar si es necesario para Wamp
 
     public static void main(String[] args) {
-        try (Connection conn = DriverManager.getConnection(URL, USER, PASS)) {
+        try (Connection conn = ClinicaDb.connect()) {
             System.out.println("--- CONECTADO A ESPECIALISTAS ---");
             Scanner scanner = new Scanner(System.in);
             int opcion = 0;
