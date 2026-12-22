@@ -1,18 +1,12 @@
 # Gestión clínica en PHP
 
-## Para qué sirve
+El personal de una clínica puede corregir el teléfono de un paciente o buscar a un especialista desde el navegador. Tras iniciar sesión, los formularios permiten editar los registros de MySQL sin escribir consultas SQL.
 
-Permite practicar el registro, la consulta, la edición y la eliminación de pacientes y especialistas desde el navegador.
-
-## Cómo funciona
-
-El inicio de sesión limita el acceso a los formularios. Cada alta, consulta, cambio o baja se refleja en las tablas de MySQL.
-
-## Cómo replicarlo
+## Configuración local
 
 Usa MySQL en el puerto 3306 y una cuenta local de pruebas con permisos para la base `dbtest`. Si la clave anterior se publicó en GitHub, cámbiala primero en MySQL. El programa lee las variables del proceso. Los valores de `.env.example` son una referencia y no se cargan automáticamente.
 
-En macOS o Linux abre Bash en esta carpeta. Define las variables en la misma terminal donde iniciarás la aplicación. Las dos últimas son opcionales.
+En macOS o Linux abre Bash en esta carpeta. Define las variables en la misma terminal donde iniciarás la aplicación. El servidor y el nombre de la base tienen valores predeterminados.
 
 ```bash
 read -r -p "Usuario MySQL: " CLINICA_DB_USER
@@ -36,7 +30,7 @@ unset CLINICA_ADMIN_USER CLINICA_ADMIN_PASSWORD
 
 Si el instalador confirma la operación, inicia `php -S 127.0.0.1:8000` y abre [el inicio de sesión](http://127.0.0.1:8000/login.php). Usa la cuenta de la aplicación. Cierra el servidor con Ctrl+C y cierra la terminal cuando termines.
 
-## Prueba de ejemplo
+## Edición de un registro
 
 Registra un paciente ficticio, modifica su teléfono y vuelve a buscarlo. Comprueba que el cambio permanece al recargar.
 

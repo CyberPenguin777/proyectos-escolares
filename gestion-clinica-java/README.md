@@ -1,18 +1,12 @@
 # Gestión clínica en Java
 
-## Para qué sirve
+Desde la consola se pueden consultar los datos de pacientes y especialistas. Cada registro tiene un identificador que permite modificarlo sin confundir a dos personas con el mismo nombre. Java envía las consultas a MySQL mediante el controlador JDBC.
 
-Permite administrar pacientes y especialistas desde la consola y practicar consultas a una base de datos con Java.
-
-## Cómo funciona
-
-El menú dirige cada operación a la clase de pacientes o de especialistas. JDBC comunica la aplicación con MySQL y utiliza el identificador de cada registro para modificarlo.
-
-## Cómo replicarlo
+## Configuración local
 
 Usa MySQL en el puerto 3306 y una cuenta local de pruebas con permisos para la base `dbtest`. Si la clave anterior se publicó en GitHub, cámbiala primero en MySQL. El programa lee las variables del proceso. Los valores de `.env.example` son una referencia y no se cargan automáticamente.
 
-En macOS o Linux abre Bash en esta carpeta. Define las variables en la misma terminal donde iniciarás la aplicación. Las dos últimas son opcionales.
+En macOS o Linux abre Bash en esta carpeta. Define las variables en la misma terminal donde iniciarás la aplicación. El servidor y el nombre de la base tienen valores predeterminados.
 
 ```bash
 read -r -p "Usuario MySQL: " CLINICA_DB_USER
@@ -33,7 +27,7 @@ java -cp ".:*" MenuPrincipal
 
 Inicia el menú cuando la prueba confirme la conexión. En Windows usa `.;*` en lugar de `.:*` para incluir el controlador JDBC. Cierra la terminal al terminar.
 
-## Prueba de ejemplo
+## Consulta desde dos aplicaciones
 
 Agrega un especialista ficticio y consulta la lista. Si usas la misma base en PHP, verifica allí el registro.
 

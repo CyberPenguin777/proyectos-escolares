@@ -1,19 +1,13 @@
 # Optimización de código
 
-## Para qué sirve
+Buscar un dato en una lista puede exigir recorrerla completa. Un conjunto acelera las consultas repetidas, aunque construirlo también cuesta tiempo. El segundo ejercicio usa `timeit` para medir las búsquedas. El tiempo de crear el conjunto queda fuera de la medición. Los otros experimentos comparan formas de sumar enteros y de calcular órbitas con NumPy.
 
-Permite medir cuánto cambia el tiempo de ejecución al modificar un algoritmo en Python.
-
-## Cómo funciona
-
-Los ejercicios usan `timeit` para comparar implementaciones de una suma, operaciones sobre una lista y cálculos con satélites. La comparación requiere los mismos datos de entrada y el mismo número de repeticiones.
-
-## Cómo replicarlo
+## Cómo reproducir la práctica
 
 1. Instala NumPy con `python3 -m pip install numpy`.
-2. Ejecuta `python3 Ejercicio1.py`, `python3 Ejercicio2.py` y `python3 Ejercicio3.py` por separado. El segundo crea una lista de un millón de elementos.
+2. Para comparar búsquedas ejecuta `python3 Ejercicio2.py`. La lista contiene un millón de elementos. Para las sumas usa `python3 Ejercicio1.py` y para las órbitas, `python3 Ejercicio3.py`.
 
-## Prueba de ejemplo
+## Cómo interpretar los tiempos
 
 Registra los tiempos en tres ejecuciones. Antes de decidir qué método es más rápido, comprueba que ambas versiones producen resultados equivalentes.
 

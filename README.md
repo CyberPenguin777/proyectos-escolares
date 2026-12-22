@@ -1,54 +1,54 @@
 # Proyectos escolares
 
-Estas 16 prácticas de Ingeniería en Sistemas Computacionales están agrupadas por área. Abre el título de cada una para consultar su objetivo, el procedimiento y una prueba de ejemplo.
+16 prácticas de Ingeniería en Sistemas Computacionales. Cada proyecto se ejecuta de forma independiente.
 
-## Cómo empezar
+## Aplicaciones y sistemas
 
-Descarga el ZIP del repositorio y descomprímelo o usa Git.
+| Proyecto | Tecnologías | Descripción |
+| :--- | :--- | :--- |
+| [Bot universitario](bot-universitario/) | Python, MySQL, Telegram Bot | Consulta de requisitos y seguimiento de trámites en Telegram. |
+| [Gestión clínica en PHP](gestion-clinica-php/) | PHP, MySQL | Gestión de pacientes y especialistas desde el navegador. |
+| [Gestión clínica en Java](gestion-clinica-java/) | Java, MySQL | Acceso por consola a la misma base de datos que utiliza la aplicación web. |
+
+## Simulación y métodos numéricos
+
+| Proyecto | Tecnologías | Descripción |
+| :--- | :--- | :--- |
+| [Generador de variables aleatorias](variables-aleatorias/) | Python | Efecto de los parámetros de una distribución sobre una muestra aleatoria. |
+| [Simulación de lesiones en el fútbol](lesiones-en-futbol/) | Python | Estimación de bajas según la actividad de cada futbolista. |
+| [Generación de números pseudoaleatorios](numeros-pseudoaleatorios/) | Python | Análisis de secuencias pseudoaleatorias y su uso en un escenario de juego. |
+| [Simulación de entregas](simulacion-de-entregas/) | Python | Comparación de tiempos de entrega simulados y observados. |
+| [Sistemas de ecuaciones lineales](sistemas-de-ecuaciones/) | Java | Comparación de soluciones directas e iterativas de un sistema lineal. |
+
+## Programación y compiladores
+
+| Proyecto | Tecnologías | Descripción |
+| :--- | :--- | :--- |
+| [Código de tres direcciones](codigo-de-tres-direcciones/) | HTML | Descomposición de expresiones en instrucciones con variables temporales. |
+| [Optimización de código](optimizacion-de-codigo/) | Python | Medición del tiempo de ejecución de algoritmos equivalentes. |
+| [Excepciones en operaciones bancarias](excepciones-bancarias-java/) | Java | Recuperación ante errores de entrada en una aplicación bancaria. |
+
+## Arquitectura de computadoras y redes
+
+| Proyecto | Tecnologías | Descripción |
+| :--- | :--- | :--- |
+| [Estadísticas de cuatro enteros](estadisticas-en-ensamblador/) | Ensamblador x86 | Cálculo de la media y los extremos con instrucciones de procesador. |
+| [Ahorro para el retiro en ensamblador](ahorro-para-el-retiro/) | Ensamblador x86 | Proyección del ahorro a partir de las aportaciones y la tasa de interés. |
+| [Máximo y mínimo de un arreglo](extremos-en-arreglos/) | HTML, MASM x64 | Búsqueda de extremos en memoria mediante comparaciones y saltos. |
+| [Pantalla LCD con Arduino](lcd-con-arduino/) | C++ | Control del texto y del intervalo entre mensajes en una pantalla LCD. |
+| [Configuración de redes WLAN](configuracion-wlan/) | JavaScript | Configuración de redes inalámbricas domésticas y de campus. |
+
+## Preparación del entorno
+
+Descarga y descomprime el ZIP o clona el repositorio.
 
 ```bash
 git clone https://github.com/CyberPenguin777/proyectos-escolares.git
 cd proyectos-escolares
 ```
 
-Abre una terminal en la carpeta de la práctica elegida. Cada proyecto es independiente. Para Python, crea un entorno con `python3 -m venv .venv` y actívalo con `source .venv/bin/activate` en macOS o Linux. En Windows usa `py -m venv .venv` y luego `.venv\Scripts\Activate.ps1` en PowerShell. Dentro del entorno puedes usar `python` en lugar de `python3`.
+Ejecuta los comandos de cada práctica desde su carpeta. Para las aplicaciones clínicas usa una base de datos local con registros ficticios.
 
-Para las aplicaciones clínicas utiliza una instancia local de MySQL con datos ficticios. No publiques tus credenciales. Para el bot, deja el archivo `.env` fuera de Git.
+### Entorno virtual de Python
 
-## Contenido por área
-
-### Aplicaciones y sistemas
-
-| Proyecto | Tecnologías | Descripción |
-| :--- | :--- | :--- |
-| [Bot universitario](bot-universitario/) | Python, MySQL, Telegram Bot | Orienta al estudiante sobre servicio social, residencia profesional y titulación. |
-| [Gestión clínica en PHP](gestion-clinica-php/) | PHP, MySQL | Aplicación web CRUD para administrar pacientes y especialistas de un centro clínico. |
-| [Gestión clínica en Java](gestion-clinica-java/) | Java, MySQL | Versión de consola para gestionar la base de datos de un centro clínico. |
-
-### Simulación y métodos numéricos
-
-| Proyecto | Tecnologías | Descripción |
-| :--- | :--- | :--- |
-| [Generador de variables aleatorias](variables-aleatorias/) | Python | Herramienta con interfaz gráfica para distribuciones Bernoulli, Binomial, Poisson, Exponencial, Gamma y Beta. |
-| [Simulación de lesiones en el fútbol](lesiones-en-futbol/) | Python | Simulación de lesiones deportivas mediante distribución de Poisson. |
-| [Generación de números pseudoaleatorios](numeros-pseudoaleatorios/) | Python | Métodos de congruencia lineal, cuadrado medio y Monte Carlo. |
-| [Simulación de entregas](simulacion-de-entregas/) | Python | Compara los tiempos de entrega simulados con los registrados en un estudio de campo. |
-| [Sistemas de ecuaciones lineales](sistemas-de-ecuaciones/) | Java | Implementaciones para resolver sistemas de ecuaciones lineales. |
-
-### Lenguajes, compiladores y optimización
-
-| Proyecto | Tecnologías | Descripción |
-| :--- | :--- | :--- |
-| [Código de tres direcciones](codigo-de-tres-direcciones/) | HTML | Ejercicios de código intermedio en tres direcciones (TAC). |
-| [Optimización de código](optimizacion-de-codigo/) | Python | Prácticas de técnicas de optimización de código. |
-| [Excepciones en operaciones bancarias](excepciones-bancarias-java/) | Java | Programa de gestión bancaria orientado al manejo de excepciones. |
-
-### Bajo nivel, redes y hardware
-
-| Proyecto | Tecnologías | Descripción |
-| :--- | :--- | :--- |
-| [Estadísticas de cuatro enteros](estadisticas-en-ensamblador/) | Ensamblador x86 | Cálculo de suma, promedio, mayor y menor de cuatro números en ensamblador. |
-| [Ahorro para el retiro en ensamblador](ahorro-para-el-retiro/) | Ensamblador x86 | Compara las versiones modular y monolítica de un simulador de ahorro. |
-| [Máximo y mínimo de un arreglo](extremos-en-arreglos/) | HTML, MASM x64 | Diapositivas web para explicar valores extremos en arreglos con ensamblador. |
-| [Pantalla LCD con Arduino](lcd-con-arduino/) | C++ | Práctica de control de pantalla LCD con Arduino. |
-| [Configuración de redes WLAN](configuracion-wlan/) | JavaScript | Presentación web sobre configuración de redes WLAN. |
+En macOS o Linux ejecuta `python3 -m venv .venv` y luego `source .venv/bin/activate`. En PowerShell usa `py -m venv .venv` y `.venv\Scripts\Activate.ps1`. Con el entorno activo puedes sustituir `python3` por `python`.

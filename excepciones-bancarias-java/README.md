@@ -1,19 +1,13 @@
 # Excepciones en operaciones bancarias
 
-## Para qué sirve
+Al escribir una letra en un menú que espera un número, el usuario puede corregir la entrada sin reiniciar el programa. La aplicación reproduce ese caso durante una operación bancaria y muestra cómo Java recupera el control después de una excepción.
 
-Permite practicar el manejo de excepciones en una aplicación bancaria de consola con datos ficticios.
-
-## Cómo funciona
-
-Las clases representan clientes, cuentas y tarjetas. El menú recibe las operaciones y captura errores de entrada para que el usuario pueda corregirlos.
-
-## Cómo replicarlo
+## Cómo reproducir la práctica
 
 1. Instala un JDK 17. Desde esta carpeta ejecuta `javac -encoding UTF-8 -d out Bitacora/src/*.java`.
-2. Inicia `java -cp out App`. Consulta también la [bitácora](Bitacora/README.md).
+2. Inicia `java -cp out App`. El [flujo de excepciones](Bitacora/README.md) explica qué ocurre al capturar una entrada inválida.
 
-## Prueba de ejemplo
+## Entrada incorrecta
 
 Introduce una letra cuando se solicite una opción numérica. Observa el mensaje y prueba de nuevo con una opción válida.
 
