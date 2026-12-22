@@ -2,6 +2,8 @@
 
 Un Arduino Uno muestra mensajes de dos líneas en una pantalla de 16 columnas. La biblioteca LiquidCrystal envía cada dato en dos bloques de cuatro bits, lo que reduce a cuatro el número de pines dedicados a datos. Cada mensaje permanece visible durante tres segundos.
 
+[Ver la demostración en TikTok](https://www.tiktok.com/@cyber_penguin777/video/7523409154011122952)
+
 ## Montaje
 
 1. Con el Arduino Uno desconectado, conecta RS y E a los pines 2 y 3. Conecta D4 a D7 de la pantalla a los pines 4 a 7 de la placa en orden.
