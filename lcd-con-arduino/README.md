@@ -6,6 +6,8 @@ Un Arduino Uno muestra mensajes de dos líneas en una pantalla de 16 columnas. L
 
 ## Montaje
 
+![Conexiones entre Arduino Uno y la pantalla LCD](circuito.svg)
+
 1. Con el Arduino Uno desconectado, conecta RS y E a los pines 2 y 3. Conecta D4 a D7 de la pantalla a los pines 4 a 7 de la placa en orden.
 2. Conecta VSS y RW a tierra y VDD a 5 V. Conecta VO al cursor de un potenciómetro de 10 kΩ entre 5 V y tierra. Alimenta la retroiluminación según la ficha del módulo, con resistencia si la requiere.
 3. Abre `lcd_display_ino.ino` en Arduino IDE. Acepta la creación de la carpeta del programa e instala LiquidCrystal. Elige la placa y el puerto antes de cargarlo.
