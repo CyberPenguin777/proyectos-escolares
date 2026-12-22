@@ -2,6 +2,10 @@
 
 16 prácticas de Ingeniería en Sistemas Computacionales. Cada proyecto se ejecuta de forma independiente.
 
+| Circuito de la pantalla LCD | Topología de la red inalámbrica |
+| :---: | :---: |
+| [![Circuito de la pantalla LCD](lcd-con-arduino/assets/circuito.png)](lcd-con-arduino/) | [![Topología de la red inalámbrica](configuracion-wlan/images/ImagenRouter.png)](configuracion-wlan/) |
+
 ## Aplicaciones y sistemas
 
 | Proyecto | Tecnologías | Descripción |
