@@ -3,7 +3,9 @@
 Antes de generar instrucciones de máquina, un compilador puede dividir una expresión en operaciones sencillas. El código de tres direcciones guarda cada resultado parcial en una variable temporal. Así se puede seguir el orden de las operaciones sin perder de vista qué valor usa cada instrucción.
 
 
-![Vista principal del visualizador de código de tres direcciones](capturas/vista.png)
+[Abrir el visualizador en el navegador](https://cyberpenguin777.github.io/proyectos-escolares/codigo-de-tres-direcciones/)
+
+![Visualizador de código de tres direcciones con el Ejercicio 1 abierto](capturas/vista.png)
 ## Cómo reproducir la práctica
 
 1. Abre [index.html](index.html) en un navegador con acceso a internet para cargar los estilos externos.
