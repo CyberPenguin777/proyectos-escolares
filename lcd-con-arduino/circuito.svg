@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" width="900" height="530"><rect width="900" height="530" fill="white"/>
 <g font-family="sans-serif" text-anchor="middle" fill="white">
-<rect x="25" y="22" width="260" height="440" rx="18" fill="#21618b"/><text x="155" y="71" font-size="26">Arduino Uno</text>
+<rect x="25" y="22" width="260" height="385" rx="18" fill="#21618b"/><rect x="25" y="407" width="260" height="46" rx="10" fill="#7553ac"/><text x="155" y="71" font-size="26">Arduino Uno</text>
 <rect x="615" y="22" width="260" height="440" rx="18" fill="#166549"/><text x="745" y="71" font-size="26">LCD 16 × 2</text>
 <path d="M285 114H615" stroke="#cc8900" stroke-width="5"/><g font-size="21"><text x="155" y="121">D2</text><text x="745" y="121">RS</text></g>
 <path d="M285 153H615" stroke="#cc8900" stroke-width="5"/><g font-size="21"><text x="155" y="160">D3</text><text x="745" y="160">E</text></g>
