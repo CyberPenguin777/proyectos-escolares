@@ -624,7 +624,7 @@
                     </div>
                 </div>
                 <div class="col-lg-6 text-center">
-                    <div style="font-size: 4.5rem;">🔍 🏎️ 💾</div>
+                    <div style="font-size: 4.5rem;"></div>
                     <p class="mt-2">Optimización y análisis de recursos</p>
                     <a href="https://github.com/20pedro01/Introduci-n-a-ensamblador/blob/main/max_min.asm"
                         target="_blank"
@@ -742,14 +742,14 @@
                         <div class="bg-dark p-2 rounded" style="font-size: 0.9rem;">ALU</div>
                     </div>
                 </div>
-                <div class="col-md-1"><span class="arrow">↔</span></div>
+                <div class="col-md-1"><span class="arrow">⇄</span></div>
                 <div class="col-md-3">
                     <div class="schema-box" style="border-color: #fff;">
                         <h3>BUS</h3>
                         <p class="small mb-0" style="font-size: 0.85rem;">Direcciones y Datos</p>
                     </div>
                 </div>
-                <div class="col-md-1"><span class="arrow">↔</span></div>
+                <div class="col-md-1"><span class="arrow">⇄</span></div>
                 <div class="col-md-3">
                     <div class="schema-box">
                         <h3 class="text-success">RAM</h3>
@@ -841,9 +841,9 @@
 
                     <!-- Controles -->
                     <div class="d-flex gap-2 justify-content-center">
-                        <button id="prevBtn" class="btn btn-sim" onclick="prevStep()">⬅ Atrás</button>
-                        <button id="nextBtn" class="btn btn-sim" onclick="nextStep()">Siguiente ➡</button>
-                        <button id="runBtn" class="btn btn-run" onclick="toggleRun()">🚀 Ejecutar todo</button>
+                        <button id="prevBtn" class="btn btn-sim" onclick="prevStep()">Atrás</button>
+                        <button id="nextBtn" class="btn btn-sim" onclick="nextStep()">Siguiente</button>
+                        <button id="runBtn" class="btn btn-run" onclick="toggleRun()">Ejecutar todo</button>
                         <button class="btn btn-outline-light" onclick="reset()">↺ Reiniciar</button>
                     </div>
                 </div>
@@ -883,15 +883,15 @@
             <h2>Posibles causas de fallo</h2>
             <ul class="list-group mt-4 bg-transparent">
                 <li class="list-group-item bg-transparent text-white border-secondary">
-                    <strong class="text-danger">⚠ Bucle infinito:</strong> Si ECX no se decrementa o la condición de
+                    <strong class="text-danger">Bucle infinito:</strong> Si ECX no se decrementa o la condición de
                     salto es incorrecta (JMP en lugar de condicionales).
                 </li>
                 <li class="list-group-item bg-transparent text-white border-secondary">
-                    <strong class="text-danger">⚠ Lectura de basura:</strong> Acceder a memoria no inicializada más allá
+                    <strong class="text-danger">Lectura de basura:</strong> Acceder a memoria no inicializada más allá
                     del final del arreglo.
                 </li>
                 <li class="list-group-item bg-transparent text-white border-secondary">
-                    <strong class="text-danger">⚠ Overflow con signo:</strong> Interpretar un número muy grande
+                    <strong class="text-danger">Overflow con signo:</strong> Interpretar un número muy grande
                     (unsigned) como negativo (signed) al usar comparaciones con signo (JG/JL vs JA/JB).
                 </li>
             </ul>
@@ -1029,7 +1029,7 @@
                 if (!line.asm && !line.label) return "";
                 const txt = line.asm || line.label;
                 const isActive = (idx === pc);
-                return `<div class="${isActive ? 'code-active' : ''}">${isActive ? '👉 ' : '   '}${txt}</div>`;
+                return `<div class="${isActive ? 'code-active' : ''}">${isActive ? '→ ' : '   '}${txt}</div>`;
             }).join("");
 
             // Auto scroll logic
@@ -1067,9 +1067,9 @@ RSI: ${cpu.RSI.toString().padEnd(5)} [Ptr]`;
 
             const runBtn = document.getElementById("runBtn");
             if (running) {
-                runBtn.innerHTML = "⏸ Pausar";
+                runBtn.innerHTML = "Pausar";
             } else {
-                runBtn.innerHTML = "🚀 Ejecutar todo";
+                runBtn.innerHTML = "Ejecutar todo";
             }
         }
 

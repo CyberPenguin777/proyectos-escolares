@@ -38,13 +38,13 @@ async def mostrar_menu_principal(update: Update, context: ContextTypes.DEFAULT_T
     # Soporta tanto mensaje directo como callback
     if update.message:
         await update.message.reply_text(
-            "📌 Menú principal — selecciona un proceso:",
+            "Menú principal — selecciona un proceso:",
             reply_markup=InlineKeyboardMarkup(keyboard),
             parse_mode="Markdown"
         )
     elif update.callback_query:
         await update.callback_query.edit_message_text(
-            "📌 Menú principal — selecciona un proceso:",
+            "Menú principal — selecciona un proceso:",
             reply_markup=InlineKeyboardMarkup(keyboard),
             parse_mode="Markdown"
         )
@@ -70,24 +70,24 @@ async def callback_menu(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     # Cerrar sesión
     if opc == "logout":
-        await query.edit_message_text("👋 Sesión cerrada. Usa /start para iniciar de nuevo.")
+        await query.edit_message_text("Sesión cerrada. Usa /start para iniciar de nuevo.")
         return
 
     # Servicio Social (proceso_id = 1)
     if opc == "proc_1":
         if not usuario_id:
-            await query.edit_message_text("❗ Debes registrarte/iniciar sesión con /start.")
+            await query.edit_message_text("Debes registrarte/iniciar sesión con /start.")
             return
-        await query.edit_message_text("📘 Servicio Social — mostrando fases una por una…")
+        await query.edit_message_text("Servicio Social — mostrando fases una por una…")
         await mostrar_fase(context, chat_id, proceso_id=1, usuario_id=usuario_id)
         return
 
     # Residencia Profesional (proceso_id = 2)
     if opc == "proc_2":
         if not usuario_id:
-            await query.edit_message_text("❗ Debes registrarte/iniciar sesión con /start.")
+            await query.edit_message_text("Debes registrarte/iniciar sesión con /start.")
             return
-        await query.edit_message_text("🏢 Residencia Profesional — mostrando fases una por una…")
+        await query.edit_message_text("Residencia Profesional — mostrando fases una por una…")
         await mostrar_fase(context, chat_id, proceso_id=2, usuario_id=usuario_id)
         return
 
@@ -99,7 +99,7 @@ async def callback_menu(update: Update, context: ContextTypes.DEFAULT_TYPE):
     # Titulación: solo opciones informativas
     if opc == "tit":
         opciones = (
-            "🎓 Titulación\n"
+            "Titulación\n"
             "- Estancia\n"
             "- Residencia profesional\n"
             "- Tesis\n"
@@ -107,9 +107,9 @@ async def callback_menu(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "- Proyecto de investigación desarrollo tecnológico\n"
             "- Proyecto integral de educación dual\n"
             "- EGEL (Examen general de egreso)\n\n"
-            "📩 Solicitud de titulación con correo personal e institucional.\n"
-            "📄 Constancia de no adeudo: se llena y Servicios Escolares recaba firmas."
+            "Solicitud de titulación con correo personal e institucional.\n"
+            "Constancia de no adeudo: se llena y Servicios Escolares recaba firmas."
         )
-        keyboard = [[InlineKeyboardButton("🔙 Volver al Menú", callback_data="back_menu")]]
+        keyboard = [[InlineKeyboardButton("Volver al Menú", callback_data="back_menu")]]
         await query.edit_message_text(opciones, parse_mode="Markdown", reply_markup=InlineKeyboardMarkup(keyboard))
         return

@@ -670,7 +670,7 @@ function nextSlide() {
     if (currentSlide < slidesData.length - 1) {
         currentSlide++;
         isExpandedAll = false; // Reset expansion state for new slide
-        document.getElementById('expandAllBtn').innerText = '↔ Expandir Todo';
+        document.getElementById('expandAllBtn').innerText = 'Expandir Todo';
         renderSlide();
         updateControls();
     }
@@ -680,7 +680,7 @@ function prevSlide() {
     if (currentSlide > 0) {
         currentSlide--;
         isExpandedAll = false; // Reset expansion state for new slide
-        document.getElementById('expandAllBtn').innerText = '↔ Expandir Todo';
+        document.getElementById('expandAllBtn').innerText = 'Expandir Todo';
         renderSlide();
         updateControls();
     }

@@ -22,9 +22,9 @@ async def mostrar_fase(context: ContextTypes.DEFAULT_TYPE, chat_id: int, proceso
     fase = db.obtener_fase_actual(usuario_id, proceso_id)
 
     if fase:
-        texto = f"📍 Siguiente fase\n➡ {fase['nombre']}"
+        texto = f"Siguiente fase\n{fase['nombre']}"
         if fase['descripcion']:
-            texto += f"\n📝 {fase['descripcion']}"
+            texto += f"\n{fase['descripcion']}"
         
         # Obtener documentos si los hay
         documentos = db.obtener_documentos_fase(fase['id'])
@@ -34,12 +34,12 @@ async def mostrar_fase(context: ContextTypes.DEFAULT_TYPE, chat_id: int, proceso
         
         # Agregar botones de descarga de documentos
         if documentos:
-            texto += "\n\n📂 Documentos disponibles:"
+            texto += "\n\nDocumentos disponibles:"
             for i, doc in enumerate(documentos):
-                keyboard.append([InlineKeyboardButton(f"📄 {doc['nombre']}", callback_data=f"download_{fase['id']}_{i}")])
+                keyboard.append([InlineKeyboardButton(f"{doc['nombre']}", callback_data=f"download_{fase['id']}_{i}")])
         
         # Botón de marcar como completada
-        keyboard.append([InlineKeyboardButton("Marcar como completada ✅", callback_data=f"done_{fase['id']}")])
+        keyboard.append([InlineKeyboardButton("Marcar como completada", callback_data=f"done_{fase['id']}")])
         
         await enviar_texto(context, chat_id, texto, reply_markup=InlineKeyboardMarkup(keyboard))
     else:
@@ -51,12 +51,12 @@ async def mostrar_fase(context: ContextTypes.DEFAULT_TYPE, chat_id: int, proceso
             [InlineKeyboardButton("Cerrar Sesión", callback_data="logout")],
         ]
         
-        await enviar_texto(context, chat_id, "🎉 ¡Has completado todas las fases de este proceso!")
+        await enviar_texto(context, chat_id, "¡Has completado todas las fases de este proceso!")
         # Regresar al menú principal
         await enviar_texto(
             context,
             chat_id,
-            "📌 Volviendo al menú principal:",
+            "Volviendo al menú principal:",
             reply_markup=InlineKeyboardMarkup(teclado_menu)
         )
 
@@ -81,11 +81,11 @@ async def marcar_completada(update: Update, context: ContextTypes.DEFAULT_TYPE):
     proceso_id = db.marcar_fase_completada(usuario_id, fase_id)
 
     if proceso_id:
-        await query.edit_message_text("✅ Fase completada.")
+        await query.edit_message_text("Fase completada.")
         # Mostrar siguiente fase
         await mostrar_fase(context, chat_id, proceso_id=proceso_id, usuario_id=usuario_id)
     else:
-        await query.edit_message_text("❌ Error al registrar avance.")
+        await query.edit_message_text("Error al registrar avance.")
 
 
 async def descargar_documento(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -116,10 +116,10 @@ async def descargar_documento(update: Update, context: ContextTypes.DEFAULT_TYPE
                     chat_id=query.message.chat_id,
                     document=f,
                     filename=f"{doc['nombre']}.txt",
-                    caption=f"📄 {doc['nombre']}"
+                    caption=f"{doc['nombre']}"
                 )
         except Exception as e:
             print(f"Error enviando documento: {e}")
-            await query.message.reply_text(f"⚠️ Error al enviar el documento.")
+            await query.message.reply_text(f"Error al enviar el documento.")
     else:
-        await query.message.reply_text("⚠️ Documento no encontrado.")
+        await query.message.reply_text("Documento no encontrado.")

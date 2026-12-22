@@ -27,7 +27,7 @@ async def solicitar_login(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     user = query.from_user.id
     estado[user] = {"modo": "login", "paso": 1}
-    await query.edit_message_text("✉ Ingresa tu correo:", parse_mode="Markdown")
+    await query.edit_message_text("Ingresa tu correo:", parse_mode="Markdown")
 
 
 async def procesar_login(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -45,7 +45,7 @@ async def procesar_login(update: Update, context: ContextTypes.DEFAULT_TYPE):
         # Guardar correo y solicitar contraseña
         estado[user]["correo"] = update.message.text
         estado[user]["paso"] = 2
-        await update.message.reply_text("🔑 Ingresa tu contraseña:", parse_mode="Markdown")
+        await update.message.reply_text("Ingresa tu contraseña:", parse_mode="Markdown")
 
     elif paso == 2:
         # Verificar credenciales
@@ -57,11 +57,11 @@ async def procesar_login(update: Update, context: ContextTypes.DEFAULT_TYPE):
         if usuario:
             # Login exitoso
             estado.pop(user)
-            await update.message.reply_text("✅ Sesión iniciada correctamente.")
+            await update.message.reply_text("Sesión iniciada correctamente.")
             return await mostrar_menu_principal(update, context)
         else:
             # Credenciales incorrectas - volver al inicio
-            await update.message.reply_text("❌ Credenciales incorrectas. Vuelve a intentarlo o regístrate.")
+            await update.message.reply_text("Credenciales incorrectas. Vuelve a intentarlo o regístrate.")
             estado.pop(user)
             await cmd_inicio(update, context)
 
@@ -79,7 +79,7 @@ async def solicitar_registro(update: Update, context: ContextTypes.DEFAULT_TYPE)
 
     user = query.from_user.id
     estado[user] = {"modo": "register", "paso": 1}
-    await query.edit_message_text("📝 Ingresa tus NOMBRES: (sin apellidos)", parse_mode="Markdown")
+    await query.edit_message_text("Ingresa tus NOMBRES: (sin apellidos)", parse_mode="Markdown")
 
 
 async def procesar_registro(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -97,19 +97,19 @@ async def procesar_registro(update: Update, context: ContextTypes.DEFAULT_TYPE):
         # Guardar nombres y solicitar apellidos
         estado[user]["nombres"] = update.message.text.upper()
         estado[user]["paso"] = 2
-        await update.message.reply_text("📝 Ahora ingresa tus APELLIDOS:")
+        await update.message.reply_text("Ahora ingresa tus APELLIDOS:")
 
     elif paso == 2:
         # Guardar apellidos y solicitar correo
         estado[user]["apellidos"] = update.message.text.upper()
         estado[user]["paso"] = 3
-        await update.message.reply_text("✉ Ingresa tu correo:")
+        await update.message.reply_text("Ingresa tu correo:")
 
     elif paso == 3:
         # Guardar correo y solicitar contraseña
         estado[user]["correo"] = update.message.text
         estado[user]["paso"] = 4
-        await update.message.reply_text("🔑 Crea una contraseña:")
+        await update.message.reply_text("Crea una contraseña:")
 
     elif paso == 4:
         # Registrar usuario
@@ -124,10 +124,10 @@ async def procesar_registro(update: Update, context: ContextTypes.DEFAULT_TYPE):
         estado.pop(user)
         
         if success:
-            await update.message.reply_text("🎉 Registro completado.")
+            await update.message.reply_text("Registro completado.")
             return await mostrar_menu_principal(update, context)
         else:
-            await update.message.reply_text("⚠️ Error: Ya estás registrado o el correo ya existe. Intenta iniciar sesión.")
+            await update.message.reply_text("Error: Ya estás registrado o el correo ya existe. Intenta iniciar sesión.")
             await cmd_inicio(update, context)
 
 
