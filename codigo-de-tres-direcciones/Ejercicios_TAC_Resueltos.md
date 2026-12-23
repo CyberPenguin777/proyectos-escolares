@@ -1,12 +1,14 @@
-# Resolución de ejercicios: Código de Tres Direcciones (TAC)
+# Ejercicios de código de tres direcciones (TAC)
+
+Cada variable temporal guarda el resultado de una operación. En el primer ejercicio, `t1` conserva la suma de `a` y `b` hasta que se multiplica por `c`. Para comprobar la traducción, sustituye las variables por valores conocidos y compara el resultado con el de la expresión original.
 
 ## Ejercicio 1
-**Código Original:**
+**Código original**
 ```text
 resultado = (a + b) * c - (d / e)
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 t1 = a + b
 t2 = d / e
@@ -18,12 +20,12 @@ resultado = t4
 ---
 
 ## Ejercicio 2
-**Código Original:**
+**Código original**
 ```text
 x = ((a * b) + (c - d)) / (e + f)
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 t1 = a * b
 t2 = c - d
@@ -36,12 +38,12 @@ x = t5
 ---
 
 ## Ejercicio 3
-**Código Original:**
+**Código original**
 ```text
 condicion = (a >= b) && (c < d) || (e == f)
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 t1 = a > b
 t2 = a == b
@@ -56,12 +58,12 @@ condicion = t7
 ---
 
 ## Ejercicio 4
-**Código Original:**
+**Código original**
 ```text
 total = (a % b) % (c + d) - (e / f) * g
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 t1 = a % b
 t2 = c + d
@@ -75,12 +77,12 @@ total = t6
 ---
 
 ## Ejercicio 5
-**Código Original:**
+**Código original**
 ```text
 valor = (a + b * c - d + e * f) / g
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 t1 = b * c
 t2 = e * f
@@ -94,12 +96,12 @@ valor = t6
 ---
 
 ## Ejercicio 6
-**Código Original:**
+**Código original**
 ```text
 x = 9 + 4 * 5 - 3 + 2 + 1 - 5 - 1 * 3
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 t1 = 4 * 5
 t2 = 1 * 3
@@ -115,7 +117,7 @@ x = t8
 ---
 
 ## Ejercicio 7
-**Código Original (Python):**
+**Código original (Python)**
 ```python
 x = 3
 y = 5
@@ -123,7 +125,7 @@ z = 7
 resultado = 2 * x ** 3 + 3 * y ** 2- z + 4 * x * y
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 x = 3
 y = 5
@@ -143,7 +145,7 @@ resultado = t9
 ---
 
 ## Ejercicio 8
-**Código Original:**
+**Código original**
 ```javascript
 if (x > 0) {
   y = x;
@@ -152,7 +154,7 @@ if (x > 0) {
 }
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 t1 = x > 0
 IfZ t1 Goto L1
@@ -167,7 +169,7 @@ End
 ---
 
 ## Ejercicio 9
-**Código Original (Python):**
+**Código original (Python)**
 ```python
 i = 0
 while i < 10:
@@ -175,7 +177,7 @@ while i < 10:
   i = i + 1
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 i = 0
 L1:
@@ -194,7 +196,7 @@ End
 ---
 
 ## Ejercicio 10
-**Código Original (PHP):**
+**Código original (PHP)**
 ```php
 function suma($a, $b) {
   return $a + $b;
@@ -202,7 +204,7 @@ function suma($a, $b) {
 $r = suma(5, 3);
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 suma:
 BeginFunc
@@ -222,7 +224,7 @@ EndFunc
 ---
 
 ## Ejercicio 11
-**Código Original (Java):**
+**Código original (Java)**
 ```java
 int a = 5, b = 10;
 if (a * 2 > b) {
@@ -232,7 +234,7 @@ if (a * 2 > b) {
 }
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 a = 5
 b = 10
@@ -252,7 +254,7 @@ End
 ---
 
 ## Ejercicio 12
-**Código Original (Python):**
+**Código original (Python)**
 ```python
 name = "Dracula"
 age = 500
@@ -265,7 +267,7 @@ else:
   print("Phew! No vampires here")
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 name = "Dracula"
 age = 500
@@ -292,7 +294,7 @@ End
 ---
 
 ## Ejercicio 13
-**Código Original (Python):**
+**Código original (Python)**
 ```python
 aliens = 5
 potencia_laser = 10
@@ -306,7 +308,7 @@ else:
   print("Quedan " + str(aliens) + " aliens enemigos.")
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 aliens = 5
 potencia_laser = 10
@@ -344,7 +346,7 @@ End
 ---
 
 ## Ejercicio 14
-**Código Original (Java):**
+**Código original (Java)**
 ```java
 int shield = 100;
 int hits = 0;
@@ -358,7 +360,7 @@ while (shield > 0) {
 System.out.println("Escudo destruido!");
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 shield = 100
 hits = 0
@@ -384,7 +386,7 @@ End
 ---
 
 ## Ejercicio 16
-**Código Original (C):**
+**Código original (C)**
 ```c
 int suma(int a, int b) {
   return a + b;
@@ -396,7 +398,7 @@ void main() {
 }
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 suma:
 BeginFunc
@@ -415,7 +417,7 @@ EndFunc
 ---
 
 ## Ejercicio 17
-**Código Original (Python):**
+**Código original (Python)**
 ```python
 def usd_a_mxn(usd):
   return usd * 18.50
@@ -427,7 +429,7 @@ mxn = 10000
 print(mxn_a_usd(mxn))
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 usd_a_mxn:
 BeginFunc
@@ -461,7 +463,7 @@ EndFunc
 ---
 
 ## Ejercicio 18
-**Código Original (C):**
+**Código original (C)**
 ```c
 int es_par(int numero) {
   return numero % 2 == 0;
@@ -477,7 +479,7 @@ int main() {
 }
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 es_par:
 BeginFunc
@@ -510,7 +512,7 @@ EndFunc
 ---
 
 ## Ejercicio 19
-**Código Original (PHP):**
+**Código original (PHP)**
 ```php
 $energy = 80;
 $attacks = 0;
@@ -524,7 +526,7 @@ while ($energy > 0) {
 echo "Energía agotada!";
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 energy = 80
 attacks = 0
@@ -553,7 +555,7 @@ End
 ---
 
 ## Ejercicio 20
-**Código Original (Python):**
+**Código original (Python)**
 ```python
 charge = 0
 special_ready = False
@@ -566,7 +568,7 @@ while not special_ready:
 print("¡Habilidad especial lista!")
 ```
 
-**Código TAC:**
+**Código de tres direcciones**
 ```text
 charge = 0
 special_ready = 0
